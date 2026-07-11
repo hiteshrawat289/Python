@@ -1,6 +1,6 @@
 """variables"""
 
-# sher = "Hitesh bhaiya"
+# name = "Hitesh bhaiya"
 
 # Hitesh = "students" #pascal case
 

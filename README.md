@@ -1,22 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mastering Python: Essential Concepts for Developers</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&family=Fraunces:ital,wght@0,300;0,700;1,300&display=swap');
 
-:root {
-  --bg:#0d1117; --bg-card:#161b22; --bg-code:#010409;
-  --border:#21262d; --text:#e6edf3; --muted:#8b949e; --dim:#484f58;
-  --red:#ff7b72; --blue:#79c0ff; --green:#56d364; --purple:#d2a8ff;
-  --orange:#ffa657; --accent:#f78166;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.7}
-<body>
 
 <nav>
   <a class="nav-logo" href="#hero">🐍 Mastering Python</a>
